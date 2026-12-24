@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/dotnet/">
+    <Project Path="dotnet/TauriCSharpBridge/TauriCSharpBridge.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Sample.Backend/Sample.Backend.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TauriCSharpBridge.Tests/TauriCSharpBridge.Tests.csproj" />
+  </Folder>
+</Solution>

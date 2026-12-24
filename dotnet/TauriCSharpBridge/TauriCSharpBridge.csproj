@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TauriCSharpBridge</RootNamespace>
+    <AssemblyName>TauriCSharpBridge</AssemblyName>
+    <Version>0.1.0</Version>
+    <IsPackable>true</IsPackable>
+    <Description>In-process JSON method bridge runtime for Tauri apps with a C# backend.</Description>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,18 @@
+[package]
+name = "tauri-csharp-bridge"
+version = "0.1.0"
+edition = "2021"
+description = "In-process C# backend hosting bridge for Tauri applications"
+license = "MIT"
+
+[lib]
+name = "tauri_csharp_bridge"
+path = "src/lib.rs"
+
+[dependencies]
+netcorehost = "0.17.0"
+serde_json = "1"
+
+[[example]]
+name = "smoke"
+path = "examples/smoke.rs"
